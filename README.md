@@ -16,8 +16,8 @@ Learn end-to-end data engineering skills.
 - [ ] COMMITS
 - [ ] PR
 
-''' PYTHON
-PRINT("HELLO")
-'''
+```python
+print("Hello GitHub")
+```
 
 [GitHub Skills](https://skills.github.com/)
